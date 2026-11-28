@@ -1,0 +1,36 @@
+{
+  "task": "R18-T034",
+  "result": "PASS",
+  "node": "v24.15.0",
+  "playwright": "1.65.1",
+  "chromium": "159.0.8154.6",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "unexpectedPageErrors": [],
+  "actual": {
+    "initializationCalls": 2,
+    "requests": [
+      {
+        "part": "snippet",
+        "maxResults": 10,
+        "q": "cats"
+      },
+      {
+        "part": "snippet",
+        "maxResults": 10,
+        "q": "dogs"
+      }
+    ],
+    "resultNodesPerSearch": 2,
+    "playerWidth": "480px",
+    "cleanup": {
+      "active": 0,
+      "timers": 0,
+      "listeners": 0,
+      "created": 4,
+      "destroyed": 4
+    }
+  }
+}

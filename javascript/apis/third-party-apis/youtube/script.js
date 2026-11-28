@@ -4,6 +4,7 @@ const searchForm = document.querySelector('form');
 const submitBtn = document.querySelector('.submit');
 
 const section = document.querySelector('section');
+const players = new Set();
 
 // When the window (tab) has finished loading, run onClientLoad()
 // to get it all started
@@ -54,6 +55,12 @@ function search(e) {
 
 // This function automatically has the response passed in as a parameter
 function onSearchResponse(response) {
+  // Removing a player's DOM node alone does not release its timers or listeners.
+  for (const player of players) {
+    player.destroy();
+  }
+  players.clear();
+
   // Empty the <section> element
   while (section.firstChild) {
       section.removeChild(section.firstChild);
@@ -73,7 +80,7 @@ function displayVideo(result, i) {
   // The YouTube Iframe Player API will replace each one with
   // an <iframe> containing the corresponding video
   const vid = document.createElement('div');
-  vidId = 'vid' + i;
+  const vidId = 'vid' + i;
   vid.id = vidId;
   section.appendChild(vid);
 
@@ -88,6 +95,7 @@ function displayVideo(result, i) {
       'onReady': onPlayerReady
     }
   });
+  players.add(player);
 
   // The onPlayerReady() handler grabs the ID of each video, and checks its duration
   // If the duration is 0, the video can't be played, so we just delete it
@@ -97,7 +105,8 @@ function displayVideo(result, i) {
     const duration = e.target.getDuration();
     if (duration === 0) {
       console.log(`Video ${myId} cannot be played, so it was deleted.`);
-      section.removeChild(e.target.a);
+      players.delete(e.target);
+      e.target.destroy();
     } else {
       console.log(`Video ${myId} ready to play.`);
     }
