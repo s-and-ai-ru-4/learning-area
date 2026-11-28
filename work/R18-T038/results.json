@@ -1,0 +1,32 @@
+{
+  "task": "R18-T038",
+  "result": "PASS",
+  "node": "v24.15.0",
+  "playwright": "1.65.1",
+  "chromium": "159.0.8154.6",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "unexpectedPageErrors": [],
+  "actual": {
+    "originalState": {
+      "inputs": 0,
+      "canvas": {
+        "width": 1280,
+        "height": 800
+      },
+      "paragraph": "Ball count: 25"
+    },
+    "payload": "<img src=x onerror=\"window.__injected = true\">",
+    "outputs": [
+      "Blue ball",
+      "<img src=x onerror=\"window.__injected = true\">",
+      "Green ball",
+      ""
+    ],
+    "injectedElements": 0,
+    "executedHandlers": 0,
+    "imageRequests": []
+  }
+}
