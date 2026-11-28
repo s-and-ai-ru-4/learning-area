@@ -1,0 +1,24 @@
+Temporary innerHTML mutation, restored after check
+Exit code: 1
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
++ actual - expected
+
++ ''
+- '<img src=x onerror="window.__injected = true">'
+
+    at file:///Users/khushaldangar/Documents/ChatGPT/New%20project%2035/learning-area/tests/course/r18-t038.mjs:40:14
+    at async run (file:///Users/khushaldangar/Documents/ChatGPT/New%20project%2035/learning-area/tests/course/harness.mjs:42:20)
+    at async file:///Users/khushaldangar/Documents/ChatGPT/New%20project%2035/learning-area/tests/course/r18-t038.mjs:3:1 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: '',
+  expected: '<img src=x onerror="window.__injected = true">',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.15.0

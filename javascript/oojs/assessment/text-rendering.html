@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Render a ball label as text</title>
+    <style>
+      body { max-width: 45rem; margin: 2rem auto; padding: 0 1rem; font-family: sans-serif; }
+      input { display: block; width: 100%; box-sizing: border-box; margin: 1rem 0; font: inherit; }
+      #rendered-text { white-space: pre-wrap; overflow-wrap: anywhere; }
+    </style>
+    <script src="text-rendering.js" defer></script>
+  </head>
+  <body>
+    <h1>Render a ball label as text</h1>
+    <p>This companion to the <a href="index.html">bouncing balls assessment</a>
+      shows how to display a user-supplied label without interpreting it as HTML.</p>
+    <form id="label-form">
+      <label for="ball-label">Ball label (plain text)</label>
+      <input id="ball-label" name="label" value="Blue ball">
+      <button>Show label</button>
+    </form>
+    <p id="rendered-text" aria-live="polite"></p>
+  </body>
+</html>
