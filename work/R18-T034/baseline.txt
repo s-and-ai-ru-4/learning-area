@@ -1,0 +1,28 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Replacing search results must destroy the previous players
++ actual - expected
+
+  {
++   active: 4,
++   listeners: 4,
++   timers: 4
+-   active: 2,
+-   listeners: 2,
+-   timers: 2
+  }
+
+    at file:///Users/khushaldangar/Documents/ChatGPT/New%20project%2035/learning-area/tests/course/r18-t034.mjs:65:14
+    at async run (file:///Users/khushaldangar/Documents/ChatGPT/New%20project%2035/learning-area/tests/course/harness.mjs:42:20)
+    at async file:///Users/khushaldangar/Documents/ChatGPT/New%20project%2035/learning-area/tests/course/r18-t034.mjs:3:1 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: { active: 4, timers: 4, listeners: 4 },
+  expected: { active: 2, timers: 2, listeners: 2 },
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.15.0
