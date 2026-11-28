@@ -1,0 +1,35 @@
+{
+  "task": "R18-T037",
+  "result": "PASS",
+  "node": "v24.15.0",
+  "playwright": "1.65.1",
+  "chromium": "159.0.8154.6",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "unexpectedPageErrors": [],
+  "actual": {
+    "defaults": {
+      "say": "Hi",
+      "to": "Mom"
+    },
+    "inputs": {
+      "say": "Hello & welcome",
+      "to": "Khushal Dangar"
+    },
+    "layout": {
+      "width": "420px",
+      "labelWidth": "240px",
+      "inputFloat": "right"
+    },
+    "submissions": [
+      {
+        "url": "http://example.com/?say=Hello+%26+welcome&to=Khushal+Dangar",
+        "method": "GET",
+        "body": null
+      }
+    ],
+    "response": "Local plain-text fixture; no request reaches example.com"
+  }
+}
