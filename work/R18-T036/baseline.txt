@@ -1,0 +1,20 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: missing-api: fallback must be visible
+
+false !== true
+
+    at file:///Users/khushaldangar/Documents/ChatGPT/New%20project%2035/learning-area/tests/course/r18-t036.mjs:42:16
+    at async run (file:///Users/khushaldangar/Documents/ChatGPT/New%20project%2035/learning-area/tests/course/harness.mjs:42:20)
+    at async file:///Users/khushaldangar/Documents/ChatGPT/New%20project%2035/learning-area/tests/course/r18-t036.mjs:3:1 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.15.0

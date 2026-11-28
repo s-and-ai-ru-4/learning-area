@@ -1,0 +1,39 @@
+{
+  "task": "R18-T036",
+  "result": "PASS",
+  "node": "v24.15.0",
+  "playwright": "1.65.1",
+  "chromium": "159.0.8154.6",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "unexpectedPageErrors": [],
+  "actual": {
+    "observations": [
+      {
+        "support": "native",
+        "controls": true,
+        "duration": 7.8,
+        "width": 320,
+        "height": 240,
+        "capability": "maybe",
+        "paused": false,
+        "playbackAdvanced": true
+      },
+      {
+        "support": "missing-api",
+        "fallback": "Your browser doesn't support HTML5 video. Here is a link to the video instead.",
+        "visibleLink": true,
+        "videoElements": 0
+      },
+      {
+        "support": "unsupported-codec",
+        "fallback": "Your browser doesn't support HTML5 video. Here is a link to the video instead.",
+        "visibleLink": true,
+        "videoElements": 0
+      }
+    ],
+    "fallbackDownloadStatus": 200
+  }
+}

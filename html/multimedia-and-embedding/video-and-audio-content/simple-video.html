@@ -11,5 +11,14 @@
     <video src="rabbit320.webm" controls>
       <p>Your browser doesn't support HTML5 video. Here is a <a href="rabbit320.webm">link to the video</a> instead.</p> 
     </video>
+    <script>
+      const video = document.querySelector('video');
+
+      // A browser may recognize <video> without supporting this file's format.
+      // In that case its native fallback children would otherwise stay hidden.
+      if (typeof video.canPlayType !== 'function' || !video.canPlayType('video/webm')) {
+        video.replaceWith(video.querySelector('p'));
+      }
+    </script>
   </body>
 </html>
