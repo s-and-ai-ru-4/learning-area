@@ -17,7 +17,8 @@
       }
 
       header {
-        background: url(header.jpg) no-repeat center;
+        /* background-color is the fallback if header.jpg fails to load */
+        background: #333 url(header.jpg) no-repeat center;
         height: 200px;
       }
 
@@ -33,6 +34,30 @@
         display: block;
         margin: 0 auto;
         max-width: 100%;
+      }
+
+      /* Image error fallback (shown by the script at the bottom of the page) */
+      img.is-broken {
+        display: none;
+      }
+
+      .img-fallback {
+        box-sizing: border-box;
+        max-width: 100%;
+        margin: 1em auto;
+        padding: 12px 16px;
+        border: 2px dashed #b00020;
+        background-color: #fdecea;
+        color: #5f1111;
+        text-align: center;
+      }
+
+      .img-fallback[hidden] {
+        display: none;
+      }
+
+      .img-fallback button {
+        margin-left: 8px;
       }
     </style>
   </head>
@@ -64,5 +89,71 @@
         <p>Header image originally by <a href="https://www.flickr.com/photos/miwok/17086751527/">Miwok</a>.</p>
       </section>
     </main>
+
+    <script>
+      // Adds a readable fallback (with a Retry button) after each image in <main>.
+      // The fallback is shown on error and cleared again when the image loads.
+      document.querySelectorAll('main img').forEach(function (img) {
+        var anchor = img.closest('picture') || img;
+
+        var fallback = document.createElement('p');
+        fallback.className = 'img-fallback';
+        fallback.setAttribute('role', 'status');
+        fallback.hidden = true;
+
+        var message = document.createElement('span');
+        var retry = document.createElement('button');
+        retry.type = 'button';
+        retry.textContent = 'Retry';
+
+        fallback.append(message, retry);
+        anchor.after(fallback);
+
+        function showError() {
+          var alt = img.getAttribute('alt') || 'image';
+          var file = (img.currentSrc || img.getAttribute('src') || '')
+            .split('?')[0].split('/').pop();
+          message.textContent = 'Image failed to load: ' + alt +
+            (file ? ' (' + file + ')' : '') + '.';
+          img.classList.add('is-broken');
+          fallback.hidden = false;
+        }
+
+        function showImage() {
+          img.classList.remove('is-broken');
+          fallback.hidden = true;
+          message.textContent = '';
+        }
+
+        img.addEventListener('error', showError);
+        img.addEventListener('load', showImage);
+
+        // Re-set the attributes so the browser selects and requests the image again.
+        retry.addEventListener('click', function () {
+          var picture = img.closest('picture');
+          if (picture) {
+            picture.querySelectorAll('source').forEach(function (source) {
+              var srcset = source.getAttribute('srcset');
+              if (srcset !== null) {
+                source.removeAttribute('srcset');
+                source.setAttribute('srcset', srcset);
+              }
+            });
+          }
+          ['srcset', 'src'].forEach(function (name) {
+            var value = img.getAttribute(name);
+            if (value !== null) {
+              img.removeAttribute(name);
+              img.setAttribute(name, value);
+            }
+          });
+        });
+
+        // The error may already have happened before this script ran.
+        if (img.complete && img.naturalWidth === 0) {
+          showError();
+        }
+      });
+    </script>
   </body>
 </html>
