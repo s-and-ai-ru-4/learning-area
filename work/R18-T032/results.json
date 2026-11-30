@@ -1,0 +1,112 @@
+{
+  "task": "R18-T032",
+  "result": "PASS",
+  "timestamp": "2026-11-30T10:55:29.342Z",
+  "node": "v26.13.1",
+  "playwright": "1.65.1",
+  "chromium": "159.0.8154.6",
+  "page": "/html/introduction-to-html/getting-started/index.html",
+  "viewportsTested": [
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "metrics": {
+        "window": {
+          "width": 360,
+          "height": 800
+        },
+        "viewportMetaContent": "width=device-width",
+        "html": {
+          "scrollWidth": 360,
+          "clientWidth": 360
+        },
+        "body": {
+          "scrollWidth": 344,
+          "clientWidth": 344
+        },
+        "paragraphsCount": 1,
+        "allBodyChildren": [
+          {
+            "tagName": "P",
+            "id": null,
+            "className": null,
+            "text": "This is my page"
+          }
+        ],
+        "mainMetrics": {
+          "text": "This is my page",
+          "rect": {
+            "x": 8,
+            "y": 16,
+            "width": 344,
+            "height": 18,
+            "left": 8,
+            "right": 352,
+            "top": 16,
+            "bottom": 34
+          },
+          "display": "block",
+          "visibility": "visible",
+          "overflow": "visible",
+          "boxSizing": "content-box"
+        },
+        "scrollContainers": [],
+        "hasHorizontalOverflow": false
+      },
+      "status": "PASS"
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "metrics": {
+        "window": {
+          "width": 1280,
+          "height": 800
+        },
+        "viewportMetaContent": "width=device-width",
+        "html": {
+          "scrollWidth": 1280,
+          "clientWidth": 1280
+        },
+        "body": {
+          "scrollWidth": 1264,
+          "clientWidth": 1264
+        },
+        "paragraphsCount": 1,
+        "allBodyChildren": [
+          {
+            "tagName": "P",
+            "id": null,
+            "className": null,
+            "text": "This is my page"
+          }
+        ],
+        "mainMetrics": {
+          "text": "This is my page",
+          "rect": {
+            "x": 8,
+            "y": 16,
+            "width": 1264,
+            "height": 18,
+            "left": 8,
+            "right": 1272,
+            "top": 16,
+            "bottom": 34
+          },
+          "display": "block",
+          "visibility": "visible",
+          "overflow": "visible",
+          "boxSizing": "content-box"
+        },
+        "scrollContainers": [],
+        "hasHorizontalOverflow": false
+      },
+      "status": "PASS"
+    }
+  ],
+  "unexpectedPageErrors": []
+}
