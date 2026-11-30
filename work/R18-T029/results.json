@@ -1,0 +1,117 @@
+{
+  "task": "R18-T029",
+  "result": "PASS",
+  "timestamp": "2026-11-30T11:42:41.677Z",
+  "node": "v26.13.1",
+  "playwright": "1.65.1",
+  "chromium": "159.0.8154.6",
+  "page": "/javascript/oojs/json/heroes.html",
+  "runs": [
+    {
+      "tag": "desktop-1280x800-no-preference",
+      "motionMetrics": {
+        "matchesReduced": false,
+        "headerAnim": "none",
+        "headerTrans": "0s",
+        "sectionAnim": "none",
+        "sectionTrans": "0s",
+        "bodyAnim": "none",
+        "bodyTrans": "0s",
+        "htmlScrollWidth": 1280,
+        "htmlClientWidth": 1280,
+        "bodyScrollWidth": 800,
+        "bodyClientWidth": 800
+      },
+      "focusMetrics": {
+        "tagName": "A",
+        "className": "skip-link",
+        "href": "#main-content",
+        "outlineStyle": "solid",
+        "outlineWidth": 3,
+        "outlineColor": "rgb(255, 191, 71)",
+        "rect": {
+          "x": 10,
+          "y": 10,
+          "width": 189.90625,
+          "height": 35,
+          "left": 10,
+          "right": 199.90625,
+          "top": 10,
+          "bottom": 45
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "tag": "desktop-1280x800-reduce",
+      "motionMetrics": {
+        "matchesReduced": true,
+        "headerAnim": "none",
+        "headerTrans": "1e-05s",
+        "sectionAnim": "none",
+        "sectionTrans": "1e-05s",
+        "bodyAnim": "none",
+        "bodyTrans": "1e-05s",
+        "htmlScrollWidth": 1280,
+        "htmlClientWidth": 1280,
+        "bodyScrollWidth": 800,
+        "bodyClientWidth": 800
+      },
+      "focusMetrics": {
+        "tagName": "A",
+        "className": "skip-link",
+        "href": "#main-content",
+        "outlineStyle": "solid",
+        "outlineWidth": 3,
+        "outlineColor": "rgb(255, 255, 255)",
+        "rect": {
+          "x": 10,
+          "y": 10,
+          "width": 189.90625,
+          "height": 35,
+          "left": 10,
+          "right": 199.90625,
+          "top": 10,
+          "bottom": 45
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "tag": "mobile-360x800-reduce",
+      "motionMetrics": {
+        "matchesReduced": true,
+        "headerAnim": "none",
+        "headerTrans": "1e-05s",
+        "sectionAnim": "none",
+        "sectionTrans": "1e-05s",
+        "bodyAnim": "none",
+        "bodyTrans": "1e-05s",
+        "htmlScrollWidth": 360,
+        "htmlClientWidth": 360,
+        "bodyScrollWidth": 360,
+        "bodyClientWidth": 360
+      },
+      "focusMetrics": {
+        "tagName": "A",
+        "className": "skip-link",
+        "href": "#main-content",
+        "outlineStyle": "solid",
+        "outlineWidth": 3,
+        "outlineColor": "rgb(255, 255, 255)",
+        "rect": {
+          "x": 10,
+          "y": 10,
+          "width": 189.90625,
+          "height": 35,
+          "left": 10,
+          "right": 199.90625,
+          "top": 10,
+          "bottom": 45
+        }
+      },
+      "status": "PASS"
+    }
+  ],
+  "unexpectedPageErrors": []
+}
