@@ -1,0 +1,33 @@
+name: R18-T045 Canvas browser check
+
+on:
+  push:
+    branches: [R18-T045]
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/r18-t045.yml'
+      - 'javascript/oojs/bouncing-balls/**'
+      - 'tests/course/r18-t045.mjs'
+      - 'package.json'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  canvas-browser-check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/course/r18-t045.mjs
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r18-t045-results
+          path: work/R18-T045/results.json

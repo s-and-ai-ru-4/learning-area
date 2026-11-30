@@ -9,7 +9,11 @@
 
   <body>
     <h1>bouncing balls</h1>
-    <canvas></canvas>
+    <canvas aria-label="Animated bouncing balls. Click or tap to change a ball's color."></canvas>
+    <p id="interaction-status" class="visually-hidden" aria-live="polite"></p>
+    <p id="canvas-fallback" role="status" hidden>
+      This bouncing-balls example needs a browser with the Canvas 2D API. Your browser does not provide a 2D canvas context, so the animation is unavailable.
+    </p>
 
     <script src="main.js"></script>
   </body>

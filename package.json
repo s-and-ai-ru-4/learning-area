@@ -1,0 +1,11 @@
+{
+  "name": "learning-area-course-checks",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:r18-t045": "node tests/course/r18-t045.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.57.0"
+  }
+}

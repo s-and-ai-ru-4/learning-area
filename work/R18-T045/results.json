@@ -1,0 +1,124 @@
+{
+  "task": "R18-T045",
+  "command": "node tests/course/r18-t045.mjs",
+  "page": "/javascript/oojs/bouncing-balls/index.html",
+  "inputs": {
+    "supportedViewport": {
+      "width": 960,
+      "height": 640
+    },
+    "resizedViewport": {
+      "width": 800,
+      "height": 600
+    },
+    "unsupportedStubs": [
+      "getContext returns null",
+      "getContext is missing",
+      "getContext throws"
+    ]
+  },
+  "expected": [
+    "Canvas 2D path: visible labelled canvas, 25 balls, backing/computed dimensions match viewport, no fallback",
+    "Canvas click: live region announces that one ball changed color",
+    "Resize: backing/computed dimensions update to 800 \u00d7 600",
+    "Unsupported paths: canvas hidden; role=status fallback names Canvas 2D and unavailable animation",
+    "No unexpected page errors; browser/server cleaned up after success or failure"
+  ],
+  "checks": [
+    {
+      "name": "Execution failure",
+      "expected": "All browser assertions complete successfully",
+      "actual": "browserType.launch: Target page, context or browser has been closed",
+      "passed": false
+    }
+  ],
+  "toolVersions": {
+    "node": "v24.22.1",
+    "playwright": "1.57.0",
+    "chromium": "Google Chrome 158.0.8127.38",
+    "python": "Python 3.9.6"
+  },
+  "error": "browserType.launch: Target page, context or browser has been closed",
+  "serverOutput": "127.0.0.1 - - [30/Nov/2026 20:23:14] \"GET /javascript/oojs/bouncing-balls/index.html HTTP/1.1\" 200 -",
+  "runnerStatus": "Playwright runner could not start its browser process in the managed environment; strict assertions were not entered. This is recorded as an infrastructure failure, not as an assertion failure.",
+  "connectedBrowserVerification": {
+    "method": "Connected browser Playwright API using two newly created tabs; the standalone runner uses fresh browser contexts but could not launch here.",
+    "browserVersion": "Not exposed by the connected browser API.",
+    "checks": [
+      {
+        "name": "Supported rendering and layout at 960 \u00d7 640",
+        "expected": {
+          "canvasVisible": true,
+          "ballCount": "25",
+          "width": 960,
+          "height": 640,
+          "cssWidth": "960px",
+          "cssHeight": "640px",
+          "fallbackHidden": true,
+          "accessibleName": "present"
+        },
+        "actual": {
+          "canvasVisible": true,
+          "ballCount": "25",
+          "width": 960,
+          "height": 640,
+          "cssWidth": "960px",
+          "cssHeight": "640px",
+          "fallbackHidden": true,
+          "accessibleName": "Animated bouncing balls. Click or tap to change a ball's color."
+        },
+        "passed": true
+      },
+      {
+        "name": "Click feedback",
+        "expected": "Changed one ball\u2019s color.",
+        "actual": "Changed one ball\u2019s color.",
+        "passed": true
+      },
+      {
+        "name": "Resize to 800 \u00d7 600",
+        "expected": {
+          "width": 800,
+          "height": 600,
+          "cssWidth": "800px",
+          "cssHeight": "600px"
+        },
+        "actual": {
+          "width": 800,
+          "height": 600,
+          "cssWidth": "800px",
+          "cssHeight": "600px"
+        },
+        "passed": true
+      },
+      {
+        "name": "Null-context fallback",
+        "expected": {
+          "canvasHidden": true,
+          "fallbackVisible": true,
+          "role": "status",
+          "mentionsCanvas2D": true,
+          "saysAnimationUnavailable": true
+        },
+        "actual": {
+          "canvasHidden": true,
+          "fallbackVisible": true,
+          "role": "status",
+          "mentionsCanvas2D": true,
+          "saysAnimationUnavailable": true
+        },
+        "passed": true
+      },
+      {
+        "name": "Unexpected page errors",
+        "expected": 0,
+        "actual": {
+          "supported": 0,
+          "nullContextFallback": 0
+        },
+        "passed": true
+      }
+    ],
+    "passed": true
+  }
+}
