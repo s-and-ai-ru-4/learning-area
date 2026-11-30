@@ -5,6 +5,9 @@ const stopBtn = document.querySelector('.stop');
 const rwdBtn = document.querySelector('.rwd');
 const fwdBtn = document.querySelector('.fwd');
 const timeLabel = document.querySelector('.time');
+const controls = document.querySelector('.controls');
+const audioFallback = document.querySelector('.audio-fallback');
+const retryBtn = document.querySelector('.audio-fallback .retry');
 
 const player = document.querySelector('audio');
 
@@ -12,12 +15,70 @@ const player = document.querySelector('audio');
 
 player.removeAttribute('controls');
 
+function showFallback() {
+  if (audioFallback) {
+    audioFallback.hidden = false;
+  }
+  if (controls) {
+    controls.style.display = 'none';
+  }
+}
+
+function hideFallback() {
+  if (audioFallback) {
+    audioFallback.hidden = true;
+  }
+  if (controls) {
+    controls.style.display = 'block';
+  }
+}
+
+// Capability check: verify if browser supports audio and at least one source codec
+const canPlayAudio = typeof player.canPlayType === 'function' &&
+  (Boolean(player.canPlayType('audio/mp3')) || Boolean(player.canPlayType('audio/ogg')));
+
+if (!canPlayAudio) {
+  showFallback();
+} else {
+  // Listen for media loading errors
+  player.addEventListener('error', showFallback);
+  const sources = player.querySelectorAll('source');
+  sources.forEach((source) => {
+    source.addEventListener('error', () => {
+      setTimeout(() => {
+        if (player.networkState === HTMLMediaElement.NETWORK_NO_SOURCE || player.error) {
+          showFallback();
+        }
+      }, 50);
+    });
+  });
+  player.addEventListener('canplay', hideFallback);
+  player.addEventListener('loadeddata', hideFallback);
+}
+
+if (retryBtn) {
+  retryBtn.onclick = function() {
+    hideFallback();
+    player.load();
+  };
+}
+
 // Define constructor for player controls object
 
 playPauseBtn.onclick = function() {
   if(player.paused) {
-    player.play();
-    playPauseBtn.textContent = 'Pause';
+    const playPromise = player.play();
+    if (playPromise !== undefined) {
+      playPromise
+        .then(() => {
+          playPauseBtn.textContent = 'Pause';
+        })
+        .catch(() => {
+          showFallback();
+        });
+    } else {
+      playPauseBtn.textContent = 'Pause';
+    }
   } else {
     player.pause();
     playPauseBtn.textContent = 'Play';
@@ -61,7 +122,7 @@ player.ontimeupdate = function() {
     secondValue = seconds;
   }
 
-  mediaTime = minuteValue + ":" + secondValue;
+  let mediaTime = minuteValue + ":" + secondValue;
   timeLabel.textContent = mediaTime;
 };
 

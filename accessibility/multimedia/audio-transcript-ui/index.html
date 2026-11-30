@@ -24,6 +24,27 @@
         width: 100%;
         height: 36px;
       }
+
+      .audio-fallback {
+        padding: 8px 12px;
+        font-size: 14px;
+        line-height: 1.4;
+      }
+
+      .audio-fallback p {
+        margin: 0;
+      }
+
+      .audio-fallback button.retry {
+        float: none;
+        display: inline-block;
+        width: auto;
+        height: auto;
+        padding: 4px 10px;
+        margin-left: 8px;
+        font-size: 12px;
+        vertical-align: middle;
+      }
     </style>
   </head>
   <body>
@@ -35,6 +56,10 @@
       <source src="../viper.ogg" type="audio/ogg">
       <p>Your browser doesn't support HTML5 audio. Here is a <a href="../viper.mp3">link to the audio</a> instead.</p>
     </audio>
+
+    <div class="audio-fallback" hidden>
+      <p>Audio playback is unavailable. Here is a <a href="../viper.mp3">link to the audio</a> instead. <button type="button" class="retry">Retry</button></p>
+    </div>
 
     <div class="controls">
       <button class="playpause">Play</button>

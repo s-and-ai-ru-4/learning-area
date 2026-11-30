@@ -1,0 +1,24 @@
+{
+  "task": "R18-T033",
+  "result": "PASS",
+  "timestamp": "2026-11-30T11:10:03.646Z",
+  "node": "v26.13.1",
+  "playwright": "1.65.1",
+  "chromium": "159.0.8154.6",
+  "page": "/accessibility/multimedia/audio-transcript-ui/index.html",
+  "phases": [
+    {
+      "name": "baseline",
+      "status": "PASS"
+    },
+    {
+      "name": "failed-asset-fallback",
+      "status": "PASS"
+    },
+    {
+      "name": "recovery",
+      "status": "PASS"
+    }
+  ],
+  "unexpectedPageErrors": []
+}
