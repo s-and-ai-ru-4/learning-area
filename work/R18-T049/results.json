@@ -1,0 +1,36 @@
+{
+  "task": "R18-T049",
+  "command": "node tests/course/r18-t049.mjs",
+  "page": "/javascript/oojs/introduction/oojs.html",
+  "timestamp": "2026-11-30T19:16:00.853Z",
+  "toolVersions": {
+    "node": "v26.13.1"
+  },
+  "phases": [
+    {
+      "name": "phase-1-baseline-and-phase-2-mutation",
+      "baseline": {
+        "pText": "This example requires you to enter commands in your browser's JavaScript console (see What are browser developer tools for more information).",
+        "aVisible": true,
+        "aText": "What are browser developer tools",
+        "aHrefAttr": "https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_are_browser_developer_tools",
+        "aHrefProp": "https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_are_browser_developer_tools",
+        "box": {
+          "width": 215.78125,
+          "height": 18
+        }
+      },
+      "mutated": {
+        "aHrefAttr": null,
+        "aHrefProp": ""
+      },
+      "passed": true
+    },
+    {
+      "name": "phase-3-unmutated-fresh-context",
+      "restoredHref": "https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_are_browser_developer_tools",
+      "passed": true
+    }
+  ],
+  "passed": true
+}
