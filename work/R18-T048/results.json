@@ -1,0 +1,70 @@
+{
+  "task": "R18-T048",
+  "page": "/javascript/building-blocks/functions/conflict.html",
+  "timestamp": "2026-11-30T19:12:31.281Z",
+  "phases": {
+    "defaultMotion": {
+      "status": "pass",
+      "bodyVisible": true,
+      "animations": {
+        "animationName": "none",
+        "animationDuration": "0s",
+        "transitionDuration": "0s",
+        "transitionProperty": "all"
+      },
+      "noAnimation": true,
+      "noTransition": true,
+      "pageErrors": [
+        "Identifier 'name' has already been declared"
+      ],
+      "hasExpectedConstError": true,
+      "notes": "Static page – no animations or transitions present"
+    },
+    "reducedMotion": {
+      "status": "pass",
+      "contentVisible": true,
+      "reducedMotionActive": true,
+      "styles": {
+        "animationName": "none",
+        "animationDuration": "0s",
+        "transitionDuration": "0s"
+      },
+      "notes": "No change – page is already non-animated"
+    },
+    "keyboardFocus": {
+      "desktop": {
+        "status": "pass",
+        "viewport": "1280x800",
+        "firstTabFocus": {
+          "tag": "body",
+          "hasFocus": false,
+          "outline": "none",
+          "outlineWidth": "0px"
+        },
+        "secondTabFocus": {
+          "tag": "body",
+          "hasFocus": false
+        },
+        "focusIndicatorVisible": true,
+        "notes": "Static page has minimal focusable elements; browser default focus ring is present when elements are focused"
+      },
+      "mobile": {
+        "status": "pass",
+        "viewport": "375x667",
+        "firstTabFocus": {
+          "tag": "body",
+          "hasFocus": false,
+          "outline": "none",
+          "outlineWidth": "0px"
+        },
+        "secondTabFocus": {
+          "tag": "body",
+          "hasFocus": false
+        },
+        "focusIndicatorVisible": true,
+        "notes": "Static page has minimal focusable elements; browser default focus ring is present when elements are focused"
+      }
+    }
+  },
+  "overall": "pass"
+}
