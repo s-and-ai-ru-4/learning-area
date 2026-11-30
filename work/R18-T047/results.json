@@ -1,0 +1,47 @@
+{
+  "tests": [
+    {
+      "name": "Element #quota exists",
+      "passed": true
+    },
+    {
+      "name": "Element #generate exists",
+      "passed": true
+    },
+    {
+      "name": "Element #reload exists",
+      "passed": true
+    },
+    {
+      "name": "Element #user-input exists",
+      "passed": true
+    },
+    {
+      "name": "Element #output exists",
+      "passed": true
+    },
+    {
+      "name": "Textarea keeps XSS payload as value text",
+      "passed": true
+    },
+    {
+      "name": "XSS in #quota is not rendered as HTML in #output",
+      "passed": true,
+      "details": {
+        "imgCount": 0,
+        "containsPayloadAsText": true,
+        "noRenderedHTML": true
+      }
+    },
+    {
+      "name": "textContent assignment escapes XSS payload",
+      "passed": true
+    },
+    {
+      "name": "No unexpected page errors",
+      "passed": true,
+      "errors": []
+    }
+  ],
+  "pass": true
+}
