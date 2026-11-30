@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Custom controls — safe track label preview</title>
+  </head>
+  <body>
+    <h1>Safe Track Label Preview</h1>
+    <p>Isolated companion example demonstrating safe plain-text rendering via <code>textContent</code>.</p>
+    <form id="label-form">
+      <label for="track-input">Track label text</label>
+      <input id="track-input" name="track-input" type="text" value="Default track" />
+      <button type="submit">Render label</button>
+    </form>
+    <div id="track-output" role="status">Default track</div>
+
+    <script>
+      const form = document.getElementById('label-form');
+      const input = document.getElementById('track-input');
+      const output = document.getElementById('track-output');
+
+      form.addEventListener('submit', (event) => {
+        event.preventDefault();
+        // Always assign via textContent so markup/script strings remain literal text.
+        output.textContent = input.value;
+      });
+    </script>
+  </body>
+</html>
