@@ -1,0 +1,215 @@
+{
+  "verifiedAt": "2026-12-01T10:53:30.217Z",
+  "target": "javascript/apis/document-manipulation/dom-example.html",
+  "deterministicMatch": true,
+  "contexts": {
+    "context1": {
+      "runLabel": "context-1",
+      "localRequests": [
+        "/dom-example.html",
+        "/dinosaur.png"
+      ],
+      "blockedExternalRequestsAfterClick": [
+        "https://www.mozilla.org/"
+      ],
+      "stubbedTitle": "Stubbed External Target",
+      "domState": {
+        "title": "Simple DOM example",
+        "bodyHTML": "<section>\n        <img src=\"dinosaur.png\" alt=\"A red Tyrannosaurus Rex: A two legged dinosaur standing upright like a human, with small arms, and a large head with lots of sharp teeth.\">\n        <p>Here we will add a link to the <a href=\"https://www.mozilla.org/\">Mozilla homepage</a></p>\n      </section>",
+        "nowIso": "2026-01-01T00:00:00.000Z",
+        "img": {
+          "src": "dinosaur.png",
+          "alt": "A red Tyrannosaurus Rex: A two legged dinosaur standing upright like a human, with small arms, and a large head with lots of sharp teeth.",
+          "complete": true,
+          "naturalWidth": 240,
+          "naturalHeight": 210
+        },
+        "anchor": {
+          "href": "https://www.mozilla.org/",
+          "text": "Mozilla homepage"
+        },
+        "fontCount": 0
+      },
+      "computedLayout": {
+        "viewport": {
+          "width": 1280,
+          "height": 800,
+          "dpr": 1
+        },
+        "docScrollWidth": 1280,
+        "docClientWidth": 1280,
+        "sectionRect": {
+          "x": 8,
+          "y": 8,
+          "width": 1264,
+          "height": 248,
+          "top": 8,
+          "right": 1272,
+          "bottom": 256,
+          "left": 8
+        },
+        "imgRect": {
+          "x": 8,
+          "y": 8,
+          "width": 240,
+          "height": 210,
+          "top": 8,
+          "right": 248,
+          "bottom": 218,
+          "left": 8
+        },
+        "paragraphRect": {
+          "x": 8,
+          "y": 238,
+          "width": 1264,
+          "height": 18,
+          "top": 238,
+          "right": 1272,
+          "bottom": 256,
+          "left": 8
+        },
+        "anchorRect": {
+          "x": 201.71875,
+          "y": 238,
+          "width": 119.515625,
+          "height": 18,
+          "top": 238,
+          "right": 321.234375,
+          "bottom": 256,
+          "left": 201.71875
+        },
+        "bodyStyles": {
+          "display": "block",
+          "fontFamily": "Times",
+          "fontSize": "16px",
+          "lineHeight": "normal",
+          "color": "rgb(0, 0, 0)",
+          "margin": "8px",
+          "padding": "0px"
+        },
+        "paragraphStyles": {
+          "display": "block",
+          "fontFamily": "Times",
+          "fontSize": "16px",
+          "lineHeight": "normal",
+          "color": "rgb(0, 0, 0)",
+          "margin": "16px 0px",
+          "padding": "0px"
+        },
+        "anchorStyles": {
+          "display": "inline",
+          "fontFamily": "Times",
+          "fontSize": "16px",
+          "lineHeight": "normal",
+          "color": "rgb(0, 0, 238)",
+          "margin": "0px",
+          "padding": "0px"
+        }
+      }
+    },
+    "context2": {
+      "runLabel": "context-2",
+      "localRequests": [
+        "/dom-example.html",
+        "/dinosaur.png"
+      ],
+      "blockedExternalRequestsAfterClick": [
+        "https://www.mozilla.org/"
+      ],
+      "stubbedTitle": "Stubbed External Target",
+      "domState": {
+        "title": "Simple DOM example",
+        "bodyHTML": "<section>\n        <img src=\"dinosaur.png\" alt=\"A red Tyrannosaurus Rex: A two legged dinosaur standing upright like a human, with small arms, and a large head with lots of sharp teeth.\">\n        <p>Here we will add a link to the <a href=\"https://www.mozilla.org/\">Mozilla homepage</a></p>\n      </section>",
+        "nowIso": "2026-01-01T00:00:00.000Z",
+        "img": {
+          "src": "dinosaur.png",
+          "alt": "A red Tyrannosaurus Rex: A two legged dinosaur standing upright like a human, with small arms, and a large head with lots of sharp teeth.",
+          "complete": true,
+          "naturalWidth": 240,
+          "naturalHeight": 210
+        },
+        "anchor": {
+          "href": "https://www.mozilla.org/",
+          "text": "Mozilla homepage"
+        },
+        "fontCount": 0
+      },
+      "computedLayout": {
+        "viewport": {
+          "width": 1280,
+          "height": 800,
+          "dpr": 1
+        },
+        "docScrollWidth": 1280,
+        "docClientWidth": 1280,
+        "sectionRect": {
+          "x": 8,
+          "y": 8,
+          "width": 1264,
+          "height": 248,
+          "top": 8,
+          "right": 1272,
+          "bottom": 256,
+          "left": 8
+        },
+        "imgRect": {
+          "x": 8,
+          "y": 8,
+          "width": 240,
+          "height": 210,
+          "top": 8,
+          "right": 248,
+          "bottom": 218,
+          "left": 8
+        },
+        "paragraphRect": {
+          "x": 8,
+          "y": 238,
+          "width": 1264,
+          "height": 18,
+          "top": 238,
+          "right": 1272,
+          "bottom": 256,
+          "left": 8
+        },
+        "anchorRect": {
+          "x": 201.71875,
+          "y": 238,
+          "width": 119.515625,
+          "height": 18,
+          "top": 238,
+          "right": 321.234375,
+          "bottom": 256,
+          "left": 201.71875
+        },
+        "bodyStyles": {
+          "display": "block",
+          "fontFamily": "Times",
+          "fontSize": "16px",
+          "lineHeight": "normal",
+          "color": "rgb(0, 0, 0)",
+          "margin": "8px",
+          "padding": "0px"
+        },
+        "paragraphStyles": {
+          "display": "block",
+          "fontFamily": "Times",
+          "fontSize": "16px",
+          "lineHeight": "normal",
+          "color": "rgb(0, 0, 0)",
+          "margin": "16px 0px",
+          "padding": "0px"
+        },
+        "anchorStyles": {
+          "display": "inline",
+          "fontFamily": "Times",
+          "fontSize": "16px",
+          "lineHeight": "normal",
+          "color": "rgb(0, 0, 238)",
+          "margin": "0px",
+          "padding": "0px"
+        }
+      }
+    }
+  }
+}

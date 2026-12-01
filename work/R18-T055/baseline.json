@@ -1,0 +1,136 @@
+{
+  "recordedAt": "2026-12-01T10:52:38.072Z",
+  "target": "javascript/apis/document-manipulation/dom-example.html",
+  "run1": {
+    "pageErrors": [],
+    "requests": [
+      "/dom-example.html",
+      "/dinosaur.png"
+    ],
+    "externalRequests": [],
+    "snapshot": {
+      "title": "Simple DOM example",
+      "bodyHTML": "<section>\n        <img src=\"dinosaur.png\" alt=\"A red Tyrannosaurus Rex: A two legged dinosaur standing upright like a human, with small arms, and a large head with lots of sharp teeth.\">\n        <p>Here we will add a link to the <a href=\"https://www.mozilla.org/\">Mozilla homepage</a></p>\n      </section>",
+      "img": {
+        "src": "dinosaur.png",
+        "alt": "A red Tyrannosaurus Rex: A two legged dinosaur standing upright like a human, with small arms, and a large head with lots of sharp teeth.",
+        "complete": true,
+        "naturalWidth": 240,
+        "naturalHeight": 210,
+        "rect": {
+          "x": 8,
+          "y": 8,
+          "width": 240,
+          "height": 210,
+          "top": 8,
+          "right": 248,
+          "bottom": 218,
+          "left": 8
+        }
+      },
+      "link": {
+        "href": "https://www.mozilla.org/",
+        "text": "Mozilla homepage",
+        "rect": {
+          "x": 201.71875,
+          "y": 238,
+          "width": 119.515625,
+          "height": 18,
+          "top": 238,
+          "right": 321.234375,
+          "bottom": 256,
+          "left": 201.71875
+        },
+        "fontFamily": "Times",
+        "fontSize": "16px",
+        "color": "rgb(0, 0, 238)"
+      },
+      "pRect": {
+        "x": 8,
+        "y": 238,
+        "width": 1264,
+        "height": 18,
+        "top": 238,
+        "right": 1272,
+        "bottom": 256,
+        "left": 8
+      },
+      "sectRect": {
+        "x": 8,
+        "y": 8,
+        "width": 1264,
+        "height": 248,
+        "top": 8,
+        "right": 1272,
+        "bottom": 256,
+        "left": 8
+      }
+    }
+  },
+  "run2": {
+    "pageErrors": [],
+    "requests": [
+      "/dom-example.html",
+      "/dinosaur.png"
+    ],
+    "externalRequests": [],
+    "snapshot": {
+      "title": "Simple DOM example",
+      "bodyHTML": "<section>\n        <img src=\"dinosaur.png\" alt=\"A red Tyrannosaurus Rex: A two legged dinosaur standing upright like a human, with small arms, and a large head with lots of sharp teeth.\">\n        <p>Here we will add a link to the <a href=\"https://www.mozilla.org/\">Mozilla homepage</a></p>\n      </section>",
+      "img": {
+        "src": "dinosaur.png",
+        "alt": "A red Tyrannosaurus Rex: A two legged dinosaur standing upright like a human, with small arms, and a large head with lots of sharp teeth.",
+        "complete": true,
+        "naturalWidth": 240,
+        "naturalHeight": 210,
+        "rect": {
+          "x": 8,
+          "y": 8,
+          "width": 240,
+          "height": 210,
+          "top": 8,
+          "right": 248,
+          "bottom": 218,
+          "left": 8
+        }
+      },
+      "link": {
+        "href": "https://www.mozilla.org/",
+        "text": "Mozilla homepage",
+        "rect": {
+          "x": 201.71875,
+          "y": 238,
+          "width": 119.515625,
+          "height": 18,
+          "top": 238,
+          "right": 321.234375,
+          "bottom": 256,
+          "left": 201.71875
+        },
+        "fontFamily": "Times",
+        "fontSize": "16px",
+        "color": "rgb(0, 0, 238)"
+      },
+      "pRect": {
+        "x": 8,
+        "y": 238,
+        "width": 1264,
+        "height": 18,
+        "top": 238,
+        "right": 1272,
+        "bottom": 256,
+        "left": 8
+      },
+      "sectRect": {
+        "x": 8,
+        "y": 8,
+        "width": 1264,
+        "height": 248,
+        "top": 8,
+        "right": 1272,
+        "bottom": 256,
+        "left": 8
+      }
+    }
+  }
+}

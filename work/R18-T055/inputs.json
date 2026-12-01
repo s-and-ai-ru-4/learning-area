@@ -1,0 +1,17 @@
+{
+  "taskId": "R18-T055",
+  "page": "javascript/apis/document-manipulation/dom-example.html",
+  "anchors": [
+    "img",
+    "a"
+  ],
+  "testScript": "tests/course/r18-t055.mjs",
+  "editedFiles": [
+    ".gitignore"
+  ],
+  "untouchedTargetFiles": [
+    "javascript/apis/document-manipulation/dom-example.html",
+    "javascript/apis/document-manipulation/dinosaur.png"
+  ],
+  "reasonTargetUnchanged": "Page uses local dinosaur.png and pure HTML with no external network requests on load, no clock/randomness, and deterministic rendering across fresh contexts."
+}
