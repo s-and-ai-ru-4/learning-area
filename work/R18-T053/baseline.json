@@ -1,0 +1,148 @@
+{
+  "recordedAt": "2026-12-01T10:31:04.467Z",
+  "target": "javascript/apis/video-audio/start/index.html",
+  "baselineNormal": {
+    "failMedia": false,
+    "pageErrors": [],
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "failedResponses": [
+      {
+        "url": "/custom-player.js",
+        "status": 404
+      }
+    ],
+    "state": {
+      "videoReadyState": 4,
+      "videoNetworkState": 1,
+      "videoError": null,
+      "videoCurrentSrc": "http://127.0.0.1:63788/video/sintel-short.webm",
+      "videoWidth": 720,
+      "videoHeight": 306,
+      "videoRect": {
+        "x": 8,
+        "y": 8,
+        "width": 722,
+        "height": 308,
+        "top": 8,
+        "right": 730,
+        "bottom": 316,
+        "left": 8
+      },
+      "hasNativeControls": true,
+      "customControlsVisibility": "hidden",
+      "sources": [
+        "video/sintel-short.mp4",
+        "video/sintel-short.webm"
+      ],
+      "buttons": [
+        {
+          "className": "play",
+          "disabled": false,
+          "ariaLabel": "play pause toggle"
+        },
+        {
+          "className": "stop",
+          "disabled": false,
+          "ariaLabel": "stop"
+        },
+        {
+          "className": "rwd",
+          "disabled": false,
+          "ariaLabel": "rewind"
+        },
+        {
+          "className": "fwd",
+          "disabled": false,
+          "ariaLabel": "fast forward"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://studio.blender.org/films/sintel/",
+          "text": "studio.blender.org/films/sintel/"
+        }
+      ],
+      "fallbackText": [],
+      "bodyText": "Sintel © copyright Blender Foundation | studio.blender.org/films/sintel/."
+    }
+  },
+  "baselineFailedMedia": {
+    "failMedia": true,
+    "pageErrors": [],
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "failedResponses": [
+      {
+        "url": "/custom-player.js",
+        "status": 404
+      },
+      {
+        "url": "/video/sintel-short.mp4",
+        "status": 404
+      },
+      {
+        "url": "/video/sintel-short.webm",
+        "status": 404
+      }
+    ],
+    "state": {
+      "videoReadyState": 0,
+      "videoNetworkState": 3,
+      "videoError": null,
+      "videoCurrentSrc": "http://127.0.0.1:63788/video/sintel-short.webm",
+      "videoWidth": 0,
+      "videoHeight": 0,
+      "videoRect": {
+        "x": 8,
+        "y": 8,
+        "width": 302,
+        "height": 152,
+        "top": 8,
+        "right": 310,
+        "bottom": 160,
+        "left": 8
+      },
+      "hasNativeControls": true,
+      "customControlsVisibility": "hidden",
+      "sources": [
+        "video/sintel-short.mp4",
+        "video/sintel-short.webm"
+      ],
+      "buttons": [
+        {
+          "className": "play",
+          "disabled": false,
+          "ariaLabel": "play pause toggle"
+        },
+        {
+          "className": "stop",
+          "disabled": false,
+          "ariaLabel": "stop"
+        },
+        {
+          "className": "rwd",
+          "disabled": false,
+          "ariaLabel": "rewind"
+        },
+        {
+          "className": "fwd",
+          "disabled": false,
+          "ariaLabel": "fast forward"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://studio.blender.org/films/sintel/",
+          "text": "studio.blender.org/films/sintel/"
+        }
+      ],
+      "fallbackText": [],
+      "bodyText": "Sintel © copyright Blender Foundation | studio.blender.org/films/sintel/."
+    }
+  }
+}

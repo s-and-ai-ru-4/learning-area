@@ -1,0 +1,102 @@
+{
+  "verifiedAt": "2026-12-01T10:39:11.520Z",
+  "target": "javascript/apis/video-audio/start/index.html",
+  "results": {
+    "missingMediaAndRecovery": {
+      "scenario": "missing-media-404-and-recovery",
+      "passed": true,
+      "pageErrors": [],
+      "fallbackState": {
+        "videoReadyState": 0,
+        "videoNetworkState": 3,
+        "videoWidth": 0,
+        "videoHeight": 0,
+        "fallbackHidden": false,
+        "fallbackRole": "alert",
+        "fallbackMessage": "Unable to load video. Please check the media source and try again.",
+        "retryDisabled": false,
+        "retryVisible": true,
+        "fbLinkHref": "video/sintel-short.mp4",
+        "creditLinkHref": "https://studio.blender.org/films/sintel/",
+        "inlineVideoFallbackLink": "video/sintel-short.mp4",
+        "controlButtons": [
+          "play",
+          "stop",
+          "rwd",
+          "fwd"
+        ],
+        "customPlayerScriptTag": true,
+        "playerRect": {
+          "x": 8,
+          "y": 8,
+          "width": 320,
+          "height": 160,
+          "top": 8,
+          "right": 328,
+          "bottom": 168,
+          "left": 8
+        },
+        "creditRect": {
+          "x": 8,
+          "y": 326,
+          "width": 460.84375,
+          "height": 18,
+          "top": 326,
+          "right": 468.84375,
+          "bottom": 344,
+          "left": 8
+        }
+      },
+      "recoveredState": {
+        "videoReadyState": 4,
+        "videoNetworkState": 1,
+        "videoError": null,
+        "videoWidth": 720,
+        "videoHeight": 306,
+        "videoCurrentSrc": "http://127.0.0.1:63944/video/sintel-short.mp4?retry=2",
+        "fallbackHidden": true,
+        "fallbackDisplay": "none",
+        "hasMediaErrorClass": false
+      },
+      "mediaResponsesDuringRecovery": [
+        {
+          "url": "/video/sintel-short.mp4?retry=2",
+          "status": 206
+        },
+        {
+          "url": "/video/sintel-short.mp4?retry=2",
+          "status": 206
+        }
+      ]
+    },
+    "emptyMediaPayloadAndRecovery": {
+      "scenario": "empty-media-payload-and-recovery",
+      "passed": true,
+      "pageErrors": [],
+      "emptyFallback": {
+        "readyState": 0,
+        "networkState": 3,
+        "fallbackHidden": false
+      },
+      "emptyRecovered": {
+        "readyState": 4,
+        "videoWidth": 720,
+        "videoHeight": 306,
+        "fallbackHidden": true
+      }
+    },
+    "normalHealthyLoad": {
+      "scenario": "normal-healthy-load",
+      "passed": true,
+      "pageErrors": [],
+      "normalState": {
+        "videoReadyState": 4,
+        "videoNetworkState": 1,
+        "videoWidth": 720,
+        "videoHeight": 306,
+        "fallbackHidden": true,
+        "fallbackDisplay": "none"
+      }
+    }
+  }
+}

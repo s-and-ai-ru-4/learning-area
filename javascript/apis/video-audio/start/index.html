@@ -11,8 +11,18 @@
       <video controls>
         <source src="video/sintel-short.mp4" type="video/mp4" />
         <source src="video/sintel-short.webm" type="video/webm" />
-        <!-- fallback content here -->
+        <p>
+          Your browser doesn't support HTML video. Here is a
+          <a href="video/sintel-short.mp4">link to the video</a> instead.
+        </p>
       </video>
+      <div class="media-fallback" role="alert" aria-live="polite" hidden>
+        <span class="media-fallback-message">Unable to load video. Please check the media source and try again.</span>
+        <div class="media-fallback-actions">
+          <button type="button" class="retry-media">Retry video</button>
+          <a class="media-fallback-link" href="video/sintel-short.mp4">Open video file</a>
+        </div>
+      </div>
       <div class="controls">
         <button class="play" data-icon="P" aria-label="play pause toggle"></button>
         <button class="stop" data-icon="S" aria-label="stop"></button>
@@ -25,6 +35,7 @@
       </div>
     </div>
     <p>Sintel &copy; copyright Blender Foundation | <a href="https://studio.blender.org/films/sintel/">studio.blender.org/films/sintel/</a>.</p>
+    <script src="media-fallback.js"></script>
     <script src="custom-player.js"></script>
   </body>
 </html>

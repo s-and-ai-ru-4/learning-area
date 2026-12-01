@@ -1,0 +1,21 @@
+{
+  "taskId": "R18-T053",
+  "page": "javascript/apis/video-audio/start/index.html",
+  "anchors": [
+    "video",
+    "button",
+    "a"
+  ],
+  "testScript": "tests/course/r18-t053.mjs",
+  "editedFiles": [
+    "javascript/apis/video-audio/start/index.html",
+    "javascript/apis/video-audio/start/style.css",
+    "javascript/apis/video-audio/start/media-fallback.js"
+  ],
+  "untouchedTeachingBehavior": [
+    "video controls with mp4 and webm sources",
+    ".controls buttonbar (.play, .stop, .timer, .rwd, .fwd)",
+    "credit link <a href=\"https://studio.blender.org/films/sintel/\">",
+    "<script src=\"custom-player.js\"></script> starter reference"
+  ]
+}
