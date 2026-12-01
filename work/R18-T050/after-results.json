@@ -1,0 +1,156 @@
+{
+  "verifiedAt": "2026-12-01T10:57:55.756Z",
+  "target": "html/forms/custom-radio-styles/index.html",
+  "results": {
+    "360x800": {
+      "viewport": "360x800",
+      "passed": true,
+      "pageErrors": [],
+      "failedLocalResponses": [],
+      "docClientWidth": 360,
+      "docScrollWidth": 360,
+      "horizontalOverflowPx": 0,
+      "formRect": {
+        "x": 8,
+        "y": 8,
+        "width": 344,
+        "height": 174.59375,
+        "top": 8,
+        "right": 352,
+        "bottom": 182.59375,
+        "left": 8
+      },
+      "radios": [
+        {
+          "value": "cherry",
+          "checked": false,
+          "rect": {
+            "x": 29,
+            "y": 50.59375,
+            "width": 20,
+            "height": 20,
+            "top": 50.59375,
+            "right": 49,
+            "bottom": 70.59375,
+            "left": 29
+          },
+          "appearance": "none",
+          "beforeTransform": "matrix(0, 0, 0, 0, 3, 3)"
+        },
+        {
+          "value": "banana",
+          "checked": true,
+          "rect": {
+            "x": 29,
+            "y": 91.59375,
+            "width": 20,
+            "height": 20,
+            "top": 91.59375,
+            "right": 49,
+            "bottom": 111.59375,
+            "left": 29
+          },
+          "appearance": "none",
+          "beforeTransform": "matrix(1, 0, 0, 1, 3, 3)"
+        },
+        {
+          "value": "strawberry",
+          "checked": false,
+          "rect": {
+            "x": 29,
+            "y": 132.59375,
+            "width": 20,
+            "height": 20,
+            "top": 132.59375,
+            "right": 49,
+            "bottom": 152.59375,
+            "left": 29
+          },
+          "appearance": "none",
+          "beforeTransform": "matrix(0, 0, 0, 0, 3, 3)"
+        }
+      ],
+      "changeEvents": [
+        "cherry",
+        "banana",
+        "strawberry",
+        "banana"
+      ]
+    },
+    "1280x800": {
+      "viewport": "1280x800",
+      "passed": true,
+      "pageErrors": [],
+      "failedLocalResponses": [],
+      "docClientWidth": 1280,
+      "docScrollWidth": 1280,
+      "horizontalOverflowPx": 0,
+      "formRect": {
+        "x": 8,
+        "y": 8,
+        "width": 1264,
+        "height": 174.59375,
+        "top": 8,
+        "right": 1272,
+        "bottom": 182.59375,
+        "left": 8
+      },
+      "radios": [
+        {
+          "value": "cherry",
+          "checked": false,
+          "rect": {
+            "x": 29,
+            "y": 50.59375,
+            "width": 20,
+            "height": 20,
+            "top": 50.59375,
+            "right": 49,
+            "bottom": 70.59375,
+            "left": 29
+          },
+          "appearance": "none",
+          "beforeTransform": "matrix(0, 0, 0, 0, 3, 3)"
+        },
+        {
+          "value": "banana",
+          "checked": true,
+          "rect": {
+            "x": 29,
+            "y": 91.59375,
+            "width": 20,
+            "height": 20,
+            "top": 91.59375,
+            "right": 49,
+            "bottom": 111.59375,
+            "left": 29
+          },
+          "appearance": "none",
+          "beforeTransform": "matrix(1, 0, 0, 1, 3, 3)"
+        },
+        {
+          "value": "strawberry",
+          "checked": false,
+          "rect": {
+            "x": 29,
+            "y": 132.59375,
+            "width": 20,
+            "height": 20,
+            "top": 132.59375,
+            "right": 49,
+            "bottom": 152.59375,
+            "left": 29
+          },
+          "appearance": "none",
+          "beforeTransform": "matrix(0, 0, 0, 0, 3, 3)"
+        }
+      ],
+      "changeEvents": [
+        "cherry",
+        "banana",
+        "strawberry",
+        "banana"
+      ]
+    }
+  }
+}

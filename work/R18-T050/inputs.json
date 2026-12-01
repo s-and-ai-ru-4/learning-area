@@ -1,0 +1,26 @@
+{
+  "taskId": "R18-T050",
+  "page": "html/forms/custom-radio-styles/index.html",
+  "anchors": [
+    "form",
+    "input"
+  ],
+  "viewports": [
+    {
+      "width": 360,
+      "height": 800
+    },
+    {
+      "width": 1280,
+      "height": 800
+    }
+  ],
+  "testScript": "tests/course/r18-t050.mjs",
+  "editedFiles": [
+    ".gitignore"
+  ],
+  "untouchedTargetFiles": [
+    "html/forms/custom-radio-styles/index.html"
+  ],
+  "reasonTargetUnchanged": "No layout defect exists at 360x800 or 1280x800; controls fit without overflow or clipping and content order is intact."
+}
