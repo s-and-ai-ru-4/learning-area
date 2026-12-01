@@ -1,0 +1,16 @@
+{
+  "taskId": "R18-T054",
+  "page": "html/forms/custom-radio-styles/index.html",
+  "anchors": [
+    "form",
+    "input"
+  ],
+  "testScript": "tests/course/r18-t054.mjs",
+  "editedFiles": [
+    ".gitignore"
+  ],
+  "untouchedTargetFiles": [
+    "html/forms/custom-radio-styles/index.html"
+  ],
+  "reasonTargetUnchanged": "Page is pure HTML and inline CSS with zero scripts, zero timers, zero dynamic DOM insertion, and idempotent radio selection/styling behavior."
+}

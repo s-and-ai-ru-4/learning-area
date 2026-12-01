@@ -1,0 +1,58 @@
+{
+  "recordedAt": "2026-12-01T10:46:37.335Z",
+  "target": "html/forms/custom-radio-styles/index.html",
+  "pageErrors": [],
+  "initial": {
+    "hasForm": true,
+    "radioValues": [
+      "cherry",
+      "banana",
+      "strawberry"
+    ],
+    "checkedValues": [],
+    "domNodeCount": 19,
+    "linkedScripts": 0,
+    "linkedStylesheets": 0,
+    "inlineStyleBlocks": 1,
+    "timers": {
+      "timeoutsCreated": 0,
+      "intervalsCreated": 0,
+      "activeTimeouts": 0,
+      "activeIntervals": 0
+    }
+  },
+  "afterToggles": {
+    "changeLog": [
+      {
+        "value": "cherry",
+        "checked": true
+      },
+      {
+        "value": "banana",
+        "checked": true
+      },
+      {
+        "value": "strawberry",
+        "checked": true
+      },
+      {
+        "value": "cherry",
+        "checked": true
+      },
+      {
+        "value": "banana",
+        "checked": true
+      }
+    ],
+    "checkedValues": [
+      "banana"
+    ],
+    "domNodeCount": 19,
+    "timers": {
+      "timeoutsCreated": 0,
+      "intervalsCreated": 0,
+      "activeTimeouts": 0,
+      "activeIntervals": 0
+    }
+  }
+}
