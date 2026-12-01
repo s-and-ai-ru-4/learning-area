@@ -1,0 +1,469 @@
+{
+  "recordedAt": "2026-12-01T09:41:31.455Z",
+  "target": "accessibility/assessment-start/assessment-files/index.html",
+  "results": {
+    "360x800": {
+      "viewport": "360x800",
+      "pageErrors": [],
+      "consoleErrors": [],
+      "beforeShowComments": {
+        "innerWidth": 360,
+        "innerHeight": 800,
+        "docClientWidth": 360,
+        "docScrollWidth": 1024,
+        "bodyClientWidth": 1024,
+        "bodyScrollWidth": 1024,
+        "horizontalOverflowPx": 664,
+        "navRect": {
+          "x": 0,
+          "y": 52,
+          "width": 1024,
+          "height": 70.46875,
+          "top": 52,
+          "right": 1024,
+          "bottom": 122.46875,
+          "left": 0
+        },
+        "navScrollWidth": 1024,
+        "navClientWidth": 1024,
+        "navScrollHeight": 70,
+        "navClientHeight": 70,
+        "searchInputRect": {
+          "x": 676,
+          "y": 71.234375,
+          "width": 231.5,
+          "height": 32,
+          "top": 71.234375,
+          "right": 907.5,
+          "bottom": 103.234375,
+          "left": 676
+        },
+        "searchSubmitRect": {
+          "x": 917.5,
+          "y": 71.234375,
+          "width": 86.5,
+          "height": 32,
+          "top": 71.234375,
+          "right": 1004,
+          "bottom": 103.234375,
+          "left": 917.5
+        },
+        "mainRect": {
+          "x": 0,
+          "y": 132.46875,
+          "width": 1024,
+          "height": 1692,
+          "top": 132.46875,
+          "right": 1024,
+          "bottom": 1824.46875,
+          "left": 0
+        },
+        "articleRect": {
+          "x": 0,
+          "y": 132.46875,
+          "width": 698.578125,
+          "height": 1692,
+          "top": 132.46875,
+          "right": 698.578125,
+          "bottom": 1824.46875,
+          "left": 0
+        },
+        "secondaryRect": {
+          "x": 708.578125,
+          "y": 132.46875,
+          "width": 315.421875,
+          "height": 1692,
+          "top": 132.46875,
+          "right": 1024,
+          "bottom": 1824.46875,
+          "left": 708.578125
+        },
+        "tableRect": {
+          "x": 30,
+          "y": 417.46875,
+          "width": 638.578125,
+          "height": 132,
+          "top": 417.46875,
+          "right": 668.578125,
+          "bottom": 549.46875,
+          "left": 30
+        },
+        "audioRect": {
+          "x": 99.28125,
+          "y": 1615.46875,
+          "width": 500,
+          "height": 54,
+          "top": 1615.46875,
+          "right": 599.28125,
+          "bottom": 1669.46875,
+          "left": 99.28125
+        },
+        "imgs": [
+          {
+            "src": "media/wild-bear.jpg",
+            "naturalWidth": 500,
+            "naturalHeight": 334,
+            "rect": {
+              "x": 99.28125,
+              "y": 629.46875,
+              "width": 500,
+              "height": 334,
+              "top": 629.46875,
+              "right": 599.28125,
+              "bottom": 963.46875,
+              "left": 99.28125
+            }
+          },
+          {
+            "src": "media/urban-bear.jpg",
+            "naturalWidth": 500,
+            "naturalHeight": 403,
+            "rect": {
+              "x": 99.28125,
+              "y": 1041.46875,
+              "width": 500,
+              "height": 403,
+              "top": 1041.46875,
+              "right": 599.28125,
+              "bottom": 1444.46875,
+              "left": 99.28125
+            }
+          }
+        ],
+        "overflowElementCount": 59,
+        "overflowSample": [
+          {
+            "tag": "body",
+            "cls": "",
+            "id": "",
+            "left": 0,
+            "right": 1024,
+            "width": 1024
+          },
+          {
+            "tag": "div",
+            "cls": "header",
+            "id": "",
+            "left": 0,
+            "right": 1024,
+            "width": 1024
+          },
+          {
+            "tag": "font",
+            "cls": "",
+            "id": "",
+            "left": 0,
+            "right": 905.5,
+            "width": 905.5
+          },
+          {
+            "tag": "div",
+            "cls": "nav",
+            "id": "",
+            "left": 0,
+            "right": 1024,
+            "width": 1024
+          },
+          {
+            "tag": "ul",
+            "cls": "",
+            "id": "",
+            "left": 0,
+            "right": 656,
+            "width": 656
+          },
+          {
+            "tag": "li",
+            "cls": "",
+            "id": "",
+            "left": 328,
+            "right": 492,
+            "width": 164
+          },
+          {
+            "tag": "a",
+            "cls": "",
+            "id": "",
+            "left": 379,
+            "right": 441,
+            "width": 62
+          },
+          {
+            "tag": "li",
+            "cls": "",
+            "id": "",
+            "left": 492,
+            "right": 656,
+            "width": 164
+          },
+          {
+            "tag": "a",
+            "cls": "",
+            "id": "",
+            "left": 555.6,
+            "right": 592.3,
+            "width": 36.7
+          },
+          {
+            "tag": "form",
+            "cls": "search",
+            "id": "",
+            "left": 656,
+            "right": 1024,
+            "width": 368
+          },
+          {
+            "tag": "input",
+            "cls": "",
+            "id": "",
+            "left": 676,
+            "right": 907.5,
+            "width": 231.5
+          },
+          {
+            "tag": "input",
+            "cls": "",
+            "id": "",
+            "left": 917.5,
+            "right": 1004,
+            "width": 86.5
+          },
+          {
+            "tag": "main",
+            "cls": "",
+            "id": "",
+            "left": 0,
+            "right": 1024,
+            "width": 1024
+          },
+          {
+            "tag": "article",
+            "cls": "",
+            "id": "",
+            "left": 0,
+            "right": 698.6,
+            "width": 698.6
+          },
+          {
+            "tag": "font",
+            "cls": "",
+            "id": "",
+            "left": 30,
+            "right": 513.5,
+            "width": 483.5
+          }
+        ]
+      },
+      "afterShowComments": {
+        "wrapperDisplay": "block",
+        "docClientWidth": 360,
+        "docScrollWidth": 1024,
+        "horizontalOverflowPx": 664,
+        "nameRect": {
+          "x": 126.5,
+          "y": 720.46875,
+          "width": 502.078125,
+          "height": 38,
+          "top": 720.46875,
+          "right": 628.578125,
+          "bottom": 758.46875,
+          "left": 126.5
+        },
+        "commentRect": {
+          "x": 142.046875,
+          "y": 768.46875,
+          "width": 486.53125,
+          "height": 38,
+          "top": 768.46875,
+          "right": 628.578125,
+          "bottom": 806.46875,
+          "left": 142.046875
+        },
+        "submitRect": {
+          "x": 256.5,
+          "y": 816.46875,
+          "width": 185.5625,
+          "height": 34,
+          "top": 816.46875,
+          "right": 442.0625,
+          "bottom": 850.46875,
+          "left": 256.5
+        },
+        "submitScrollWidth": 186,
+        "submitClientWidth": 186
+      },
+      "commentCountAfterSubmit": 2
+    },
+    "1280x800": {
+      "viewport": "1280x800",
+      "pageErrors": [],
+      "consoleErrors": [],
+      "beforeShowComments": {
+        "innerWidth": 1280,
+        "innerHeight": 800,
+        "docClientWidth": 1280,
+        "docScrollWidth": 1280,
+        "bodyClientWidth": 1024,
+        "bodyScrollWidth": 1024,
+        "horizontalOverflowPx": 0,
+        "navRect": {
+          "x": 128,
+          "y": 52,
+          "width": 1024,
+          "height": 70.46875,
+          "top": 52,
+          "right": 1152,
+          "bottom": 122.46875,
+          "left": 128
+        },
+        "navScrollWidth": 1024,
+        "navClientWidth": 1024,
+        "navScrollHeight": 70,
+        "navClientHeight": 70,
+        "searchInputRect": {
+          "x": 804,
+          "y": 71.234375,
+          "width": 231.5,
+          "height": 32,
+          "top": 71.234375,
+          "right": 1035.5,
+          "bottom": 103.234375,
+          "left": 804
+        },
+        "searchSubmitRect": {
+          "x": 1045.5,
+          "y": 71.234375,
+          "width": 86.5,
+          "height": 32,
+          "top": 71.234375,
+          "right": 1132,
+          "bottom": 103.234375,
+          "left": 1045.5
+        },
+        "mainRect": {
+          "x": 128,
+          "y": 132.46875,
+          "width": 1024,
+          "height": 1692,
+          "top": 132.46875,
+          "right": 1152,
+          "bottom": 1824.46875,
+          "left": 128
+        },
+        "articleRect": {
+          "x": 128,
+          "y": 132.46875,
+          "width": 698.578125,
+          "height": 1692,
+          "top": 132.46875,
+          "right": 826.578125,
+          "bottom": 1824.46875,
+          "left": 128
+        },
+        "secondaryRect": {
+          "x": 836.578125,
+          "y": 132.46875,
+          "width": 315.421875,
+          "height": 1692,
+          "top": 132.46875,
+          "right": 1152,
+          "bottom": 1824.46875,
+          "left": 836.578125
+        },
+        "tableRect": {
+          "x": 158,
+          "y": 417.46875,
+          "width": 638.578125,
+          "height": 132,
+          "top": 417.46875,
+          "right": 796.578125,
+          "bottom": 549.46875,
+          "left": 158
+        },
+        "audioRect": {
+          "x": 227.28125,
+          "y": 1615.46875,
+          "width": 500,
+          "height": 54,
+          "top": 1615.46875,
+          "right": 727.28125,
+          "bottom": 1669.46875,
+          "left": 227.28125
+        },
+        "imgs": [
+          {
+            "src": "media/wild-bear.jpg",
+            "naturalWidth": 500,
+            "naturalHeight": 334,
+            "rect": {
+              "x": 227.28125,
+              "y": 629.46875,
+              "width": 500,
+              "height": 334,
+              "top": 629.46875,
+              "right": 727.28125,
+              "bottom": 963.46875,
+              "left": 227.28125
+            }
+          },
+          {
+            "src": "media/urban-bear.jpg",
+            "naturalWidth": 500,
+            "naturalHeight": 403,
+            "rect": {
+              "x": 227.28125,
+              "y": 1041.46875,
+              "width": 500,
+              "height": 403,
+              "top": 1041.46875,
+              "right": 727.28125,
+              "bottom": 1444.46875,
+              "left": 227.28125
+            }
+          }
+        ],
+        "overflowElementCount": 0,
+        "overflowSample": []
+      },
+      "afterShowComments": {
+        "wrapperDisplay": "block",
+        "docClientWidth": 1280,
+        "docScrollWidth": 1280,
+        "horizontalOverflowPx": 0,
+        "nameRect": {
+          "x": 254.5,
+          "y": 720.46875,
+          "width": 502.078125,
+          "height": 38,
+          "top": 720.46875,
+          "right": 756.578125,
+          "bottom": 758.46875,
+          "left": 254.5
+        },
+        "commentRect": {
+          "x": 270.046875,
+          "y": 768.46875,
+          "width": 486.53125,
+          "height": 38,
+          "top": 768.46875,
+          "right": 756.578125,
+          "bottom": 806.46875,
+          "left": 270.046875
+        },
+        "submitRect": {
+          "x": 384.5,
+          "y": 816.46875,
+          "width": 185.5625,
+          "height": 34,
+          "top": 816.46875,
+          "right": 570.0625,
+          "bottom": 850.46875,
+          "left": 384.5
+        },
+        "submitScrollWidth": 186,
+        "submitClientWidth": 186
+      },
+      "commentCountAfterSubmit": 2
+    }
+  }
+}

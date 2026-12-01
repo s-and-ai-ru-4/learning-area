@@ -1,0 +1,152 @@
+{
+  "verifiedAt": "2026-12-01T10:05:19.348Z",
+  "target": "accessibility/assessment-start/assessment-files/index.html",
+  "results": {
+    "360x800": {
+      "viewport": "360x800",
+      "passed": true,
+      "pageErrors": [],
+      "failedLocalResponses": [],
+      "initialLayout": {
+        "docClientWidth": 360,
+        "docScrollWidth": 360,
+        "horizontalOverflowPx": 0,
+        "tableScrollWidth": 357,
+        "tableClientWidth": 328,
+        "tableOverflowX": "auto",
+        "navHeight": 92,
+        "articleRect": {
+          "x": 0,
+          "y": 180,
+          "width": 360,
+          "height": 1870.453125,
+          "top": 180,
+          "right": 360,
+          "bottom": 2050.453125,
+          "left": 0
+        },
+        "secondaryRect": {
+          "x": 0,
+          "y": 2060.453125,
+          "width": 360,
+          "height": 199,
+          "top": 2060.453125,
+          "right": 360,
+          "bottom": 2259.453125,
+          "left": 0
+        }
+      },
+      "expandedLayout": {
+        "docClientWidth": 360,
+        "docScrollWidth": 360,
+        "horizontalOverflowPx": 0,
+        "nameRect": {
+          "x": 26,
+          "y": 528.453125,
+          "width": 308,
+          "height": 38,
+          "top": 528.453125,
+          "right": 334,
+          "bottom": 566.453125,
+          "left": 26
+        },
+        "commentRect": {
+          "x": 26,
+          "y": 593.453125,
+          "width": 308,
+          "height": 38,
+          "top": 593.453125,
+          "right": 334,
+          "bottom": 631.453125,
+          "left": 26
+        },
+        "submitRect": {
+          "x": 105,
+          "y": 641.453125,
+          "width": 150,
+          "height": 32,
+          "top": 641.453125,
+          "right": 255,
+          "bottom": 673.453125,
+          "left": 105
+        },
+        "submitScrollWidth": 150,
+        "submitClientWidth": 150
+      },
+      "commentCountAfterSubmit": 2
+    },
+    "1280x800": {
+      "viewport": "1280x800",
+      "passed": true,
+      "pageErrors": [],
+      "failedLocalResponses": [],
+      "initialLayout": {
+        "docClientWidth": 1280,
+        "docScrollWidth": 1280,
+        "horizontalOverflowPx": 0,
+        "tableScrollWidth": 639,
+        "tableClientWidth": 639,
+        "tableOverflowX": "visible",
+        "navHeight": 70.46875,
+        "articleRect": {
+          "x": 128,
+          "y": 132.46875,
+          "width": 698.578125,
+          "height": 1692,
+          "top": 132.46875,
+          "right": 826.578125,
+          "bottom": 1824.46875,
+          "left": 128
+        },
+        "secondaryRect": {
+          "x": 836.578125,
+          "y": 132.46875,
+          "width": 315.421875,
+          "height": 1692,
+          "top": 132.46875,
+          "right": 1152,
+          "bottom": 1824.46875,
+          "left": 836.578125
+        }
+      },
+      "expandedLayout": {
+        "docClientWidth": 1280,
+        "docScrollWidth": 1280,
+        "horizontalOverflowPx": 0,
+        "nameRect": {
+          "x": 254.5,
+          "y": 720.46875,
+          "width": 502.078125,
+          "height": 38,
+          "top": 720.46875,
+          "right": 756.578125,
+          "bottom": 758.46875,
+          "left": 254.5
+        },
+        "commentRect": {
+          "x": 270.046875,
+          "y": 768.46875,
+          "width": 486.53125,
+          "height": 38,
+          "top": 768.46875,
+          "right": 756.578125,
+          "bottom": 806.46875,
+          "left": 270.046875
+        },
+        "submitRect": {
+          "x": 384.5,
+          "y": 816.46875,
+          "width": 185.5625,
+          "height": 34,
+          "top": 816.46875,
+          "right": 570.0625,
+          "bottom": 850.46875,
+          "left": 384.5
+        },
+        "submitScrollWidth": 186,
+        "submitClientWidth": 186
+      },
+      "commentCountAfterSubmit": 2
+    }
+  }
+}

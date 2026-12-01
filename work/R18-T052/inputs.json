@@ -1,0 +1,27 @@
+{
+  "taskId": "R18-T052",
+  "page": "accessibility/assessment-start/assessment-files/index.html",
+  "anchors": [
+    "#name",
+    "#comment"
+  ],
+  "viewports": [
+    {
+      "width": 360,
+      "height": 800
+    },
+    {
+      "width": 1280,
+      "height": 800
+    }
+  ],
+  "testScript": "tests/course/r18-t052.mjs",
+  "editedFiles": [
+    "accessibility/assessment-start/assessment-files/style.css",
+    ".gitignore"
+  ],
+  "untouchedTeachingFiles": [
+    "accessibility/assessment-start/assessment-files/index.html",
+    "accessibility/assessment-start/assessment-files/main.js"
+  ]
+}
